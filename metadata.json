@@ -1,0 +1,5 @@
+{
+  "name": "Basque Translator Pro",
+  "description": "An advanced translation tool to convert Spanish text into high-quality, linguistically accurate Basque, following specific academic guidelines. Users can upload a text file, and the app uses a Gemini model with precise instructions to provide an exquisite translation, which can then be downloaded as a Quarto markdown (.qmd) file.",
+  "requestFramePermissions": []
+}

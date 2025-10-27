@@ -1,0 +1,9 @@
+{
+  "name": "basque-translator-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dependencies for Netlify Functions",
+  "dependencies": {
+    "@google/genai": "^1.27.0"
+  }
+}
